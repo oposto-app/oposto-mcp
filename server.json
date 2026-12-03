@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oposto-app/oposto",
+  "title": "Oposto",
+  "description": "Plan, write and schedule social media posts, carousels and campaigns in your brand's voice.",
+  "version": "0.7.0",
+  "websiteUrl": "https://oposto.app",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.oposto.app/functions/v1/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/oposto-app/oposto-mcp",
+    "source": "github"
+  }
+}
