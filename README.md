@@ -7,7 +7,7 @@
 | Server URL | `https://api.oposto.app/functions/v1/mcp` |
 | Transport | Streamable HTTP (remote, nothing to install) |
 | Authentication | OAuth 2.1 with PKCE and dynamic client registration |
-| Tools | 55 (39 read, 16 write), each annotated `readOnlyHint` or `destructiveHint` |
+| Tools | 135 (50 read, 85 write), each annotated `readOnlyHint` or `destructiveHint` |
 | Networks | Instagram, TikTok, LinkedIn, Facebook, YouTube, X, Threads, Pinterest |
 | Account | An [Oposto](https://oposto.app) account (free plan available) |
 
@@ -52,6 +52,10 @@ Step-by-step guides for each assistant: [oposto.app/en/agents](https://oposto.ap
 - "What worked best on my account this month? Prepare three post ideas in the same spirit and add them to my idea board."
 - "Turn this 2-hour Twitch VOD into 10 vertical clips with captions."
 - "Rename the last 10 media I uploaded and move them into a folder called Summer 2026."
+
+## Who writes your posts
+
+When you ask for a post, a campaign plan, a reaction, a link page or a score, your assistant sends your request to Oposto, and **another AI model writes the result, not your assistant**. That AI is run by Oposto (made by Oboolot) on models hosted by OpenAI, Google (Gemini) and Anthropic. ElevenLabs turns speech into text when you ask for a transcript or for clips. Your assistant then shows you the text Oposto wrote. When you give the exact text yourself, it is saved word for word.
 
 ## Tools
 
