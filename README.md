@@ -50,35 +50,47 @@ Step-by-step guides for each assistant: [oposto.app/en/agents](https://oposto.ap
 - "Read my brand profile and write 3 LinkedIn posts about our new feature, then schedule them Tuesday, Wednesday and Thursday at 9 am."
 - "Find the photos in the Products folder and make a carousel from them."
 - "What worked best on my account this month? Prepare three post ideas in the same spirit and add them to my idea board."
-- "Turn this 2-hour Twitch VOD into 10 vertical clips with captions." (through the `assistant` tool)
+- "Turn this 2-hour Twitch VOD into 10 vertical clips with captions."
 - "Rename the last 10 media I uploaded and move them into a folder called Summer 2026."
 
 ## Tools
 
 **Read**: projects, the full brand profile (Content DNA: voice, audience, rules, products, colors, fonts), posts and schedule, campaigns, ideas, media library and folders, documents and memory files, videos, storyboards and quick clips, statistics and Oposto's reading of them, weekly inspirations (hooks, trends, posts to react to), competitors, radar watches, link-in-bio pages, notifications, quota, publish options, past Oposto conversations.
 
-**Write**: `assistant` (creates posts, carousels, slides, videos and campaigns, and runs any skill of the Oposto chat), `update_post`, `schedule_post`, `set_publish_options`, `archive_posts`, `delete_post`, `update_campaign`, `delete_campaign`, `update_content_dna` (field by field, guarded against concurrent edits), `import_media`, `update_assets`, `delete_assets`, `create_media_folder`, `create_idea`, `update_ideas`, `delete_ideas`.
+**Write**: create and edit posts, carousels, slides, images, voice-overs, videos, clips and whole campaigns, each with its own tool (`create_post`, `create_campaign`, `edit_post_text`, `set_post_images`, `generate_image`, `create_video`, `clip_long_video`…), schedule and move posts (`schedule_post`, `move_posts`), score a post before it goes out (`score_post`), organise the media library, edit the brand profile field by field, follow competitors and topics, build link-in-bio pages.
 
 <details>
-<summary>Full list of the 55 tools</summary>
+<summary>Full list of the 135 tools</summary>
 
 | Tool | Type |
 |---|---|
-| list_my_projects, get_project_info, get_project_summary, check_quota | read |
-| get_content_dna | read |
-| list_posts, list_scheduled_posts, get_post, get_publish_options | read |
-| list_campaigns, get_campaign | read |
-| list_ideas, list_inspirations, get_weekly_inspirations | read |
-| list_assets, get_asset, list_media_folders, list_documents, get_document | read |
-| list_video_projects, get_video_project, list_storyboards, get_storyboard, list_quick_clips | read |
-| get_analytics, get_insights_reading, list_benchmark_syntheses, list_competitors | read |
-| list_radar_searches, list_radar_watches, list_networks, list_avatars, search_voices | read |
-| list_link_pages, list_project_skills, list_conversations, get_conversation, list_my_notifications, get_job_status | read |
-| assistant | write |
-| update_post, schedule_post, set_publish_options, archive_posts, delete_post | write |
-| update_campaign, delete_campaign, update_content_dna | write |
-| import_media, update_assets, delete_assets, create_media_folder | write |
-| create_idea, update_ideas, delete_ideas | write |
+| list_my_projects, get_project_info, get_content_dna, list_networks, list_documents | read |
+| get_document, check_quota, list_posts, get_post, list_scheduled_posts | read |
+| get_publish_options, get_job_status, list_campaigns, get_campaign, list_ideas | read |
+| list_assets, get_asset, list_media_folders, list_video_projects, get_video_project | read |
+| list_quick_clips, list_avatars, search_voices, list_link_pages, get_insights_reading | read |
+| get_analytics, get_weekly_inspirations, list_radar_watches, list_competitors, list_benchmark_syntheses | read |
+| get_project_summary, list_inspirations, list_storyboards, get_storyboard, list_conversations | read |
+| get_conversation, list_radar_searches, list_my_notifications, get_post_activity, find_sounds | read |
+| search_stock_media, search_gifs, list_team_members, read_oposto_help, get_cutout | read |
+| search_social_posts, read_post_comments, find_creators, get_trending_hashtags, get_import_status | read |
+| update_content_dna, schedule_post, update_post, set_publish_options, archive_posts | write |
+| delete_post, update_campaign, delete_campaign, create_idea, update_ideas | write |
+| delete_ideas, import_media, update_assets, delete_assets, create_media_folder | write |
+| create_post, edit_post_text, set_post_images, change_post_format, duplicate_post | write |
+| score_post, add_post_comment, resolve_post_comment, create_share_link, set_post_sound | write |
+| create_campaign, write_campaign_posts, move_posts, edit_campaign_posts, add_campaign_posts | write |
+| undo_post_changes, transcribe_media, import_stock_media, import_gif, create_video_script | write |
+| update_video_script, clip_long_video, schedule_videos, create_radar_watch, update_radar_watch | write |
+| delete_radar_watch, run_radar_watch, sort_radar_post, add_competitor, remove_competitors | write |
+| refresh_inspirations, refresh_analytics, update_brand_design, refresh_brand_profile, save_feedback | write |
+| save_brand_rule, set_logo_rule, delete_brand_rules, add_product, update_product | write |
+| remove_product, link_product_photos, set_networks, create_link_page, update_link_page | write |
+| create_post_from_media, edit_post_slides, redo_post, replan_campaign, generate_image | write |
+| edit_image, create_product_photos, create_meme, cut_out_subject, render_html_image | write |
+| generate_voiceover, generate_dialogue, generate_music, create_video, edit_video | write |
+| create_avatar, update_avatar, delete_avatars, design_avatar_voice, clone_avatar_voice | write |
+| read_social_account, import_social_post, prepare_reaction, run_code, manage_ad_plan | write |
 
 </details>
 
